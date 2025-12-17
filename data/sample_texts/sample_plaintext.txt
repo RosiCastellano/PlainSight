@@ -1,0 +1,13 @@
+THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG
+
+This is a sample plaintext file for testing the PlainSight cryptanalysis toolkit.
+It contains various English text that can be encrypted with different ciphers
+and then used to test the cracking algorithms.
+
+PACK MY BOX WITH FIVE DOZEN LIQUOR JUGS
+
+The frequency of letters in English text follows a predictable pattern,
+with E being the most common letter at approximately 12.7% of all letters.
+Other common letters include T, A, O, I, N, S, H, and R.
+
+SPHINX OF BLACK QUARTZ JUDGE MY VOW
